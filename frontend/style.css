@@ -1,0 +1,55 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f5f7fb;
+  font-family:
+    "Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC",
+    sans-serif;
+}
+main {
+  position: relative;
+  background: white;
+  width: 1440px;
+  height: 900px;
+  margin: auto;
+  overflow: hidden;
+}
+main > * {
+  position: absolute;
+  white-space: pre;
+  overflow: visible;
+}
+button,
+textarea {
+  border: none;
+  background: transparent;
+  font: inherit;
+  padding: 0;
+  border-radius: 7px;
+}
+button {
+  cursor: pointer;
+}
+button:hover {
+  background: #3568e50c;
+}
+:focus-visible {
+  outline: 2px solid #4779ef;
+}
+textarea {
+  white-space: pre-wrap;
+  resize: none;
+  overflow: auto;
+  color: #243a58;
+}
+textarea::placeholder {
+  color: #8194b0;
+}
+textarea:focus {
+  outline: none;
+}
+svg {
+  pointer-events: none;
+}
