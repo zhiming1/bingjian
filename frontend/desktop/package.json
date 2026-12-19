@@ -1,0 +1,33 @@
+{
+  "name": "bingjian-desktop",
+  "productName": "并肩",
+  "version": "0.1.0",
+  "description": "并肩 · 企业 AI 工作台",
+  "author": "zhiming1",
+  "private": true,
+  "type": "module",
+  "main": "main.cjs",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "node ../scripts/icons.mjs && vite build --base=./",
+    "start": "npm run build && electron .",
+    "pack": "npm run build && electron-builder --dir --publish never",
+    "dist:win": "npm run build && electron-builder --win nsis --x64 --publish never",
+    "dist:mac": "npm run build && electron-builder --mac dmg --arm64 --x64 --publish never",
+    "test": "npm run build && node test.mjs desktop"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0",
+    "playwright-core": "1.66.1",
+    "vite": "8.4.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhiming1/bingjian.git",
+    "directory": "frontend/desktop"
+  }
+}

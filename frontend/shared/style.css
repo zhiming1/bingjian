@@ -2,6 +2,8 @@
   box-sizing: border-box;
 }
 body {
+  display: flex;
+  min-height: 100vh;
   margin: 0;
   background: #f5f7fb;
   font-family:
@@ -9,6 +11,7 @@ body {
     sans-serif;
 }
 main {
+  flex: none;
   position: relative;
   background: white;
   width: 1440px;

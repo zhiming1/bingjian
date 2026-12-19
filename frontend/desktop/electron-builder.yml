@@ -1,0 +1,22 @@
+appId: com.zhiming1.bingjian
+productName: 并肩
+directories:
+  output: release
+files:
+  - main.cjs
+  - dist/**/*
+asar: true
+artifactName: Bingjian-${version}-${os}-${arch}.${ext}
+win:
+  icon: build/icon.png
+  target: nsis
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+mac:
+  # Internal builds use ad-hoc signing until a Developer ID is configured.
+  identity: "-"
+  category: public.app-category.productivity
+  icon: build/icon.png
+  target: dmg

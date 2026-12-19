@@ -1,5 +1,8 @@
+import design from "./design.json";
+import "./style.css";
+
 const stage = document.querySelector("main");
-const { pages, items } = await fetch("design.json").then((r) => r.json());
+const { pages, items } = design;
 const drafts = new Map();
 const svgNS = "http://www.w3.org/2000/svg";
 function resize() {
